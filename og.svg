@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#142B4F"/>
+  <rect y="606" width="400" height="24" fill="#B3242B"/><rect x="400" y="606" width="400" height="24" fill="#1D3A66"/><rect x="800" y="606" width="400" height="24" fill="#3E8FCC"/>
+  <g transform="translate(96 150) scale(5.2)">
+    <path d="M24 2 L45 9 V27 C45 40 36 49 24 54 C12 49 3 40 3 27 V9 Z" fill="#0E1F3A" stroke="#FFFFFF" stroke-opacity=".25"/>
+    <path d="M12 35 L24 27 L36 35" fill="none" stroke="#3E8FCC" stroke-width="4.5"/>
+    <path d="M12 26 L24 18 L36 26" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+    <path d="M12 17 L24 9 L36 17" fill="none" stroke="#C8323A" stroke-width="4.5"/>
+  </g>
+  <text x="420" y="285" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="92" fill="#FFFFFF">TRISHAKTI</text>
+  <text x="424" y="345" font-family="Arial, sans-serif" font-weight="600" font-size="34" letter-spacing="6" fill="#B9C3D3">DEFENCE ACADEMY</text>
+  <text x="424" y="430" font-family="Arial, sans-serif" font-size="32" fill="#F4F2EC">NDA · CDS · AFCAT · SSB · Agniveer</text>
+</svg>
